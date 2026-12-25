@@ -14,5 +14,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/tanaybhomia/DeepDive.git
-        tag: v1.2.0
-        commit: 68ed770373b11358585d08c8b10bda946688c00c
+        tag: v1.2.1
+        commit: 7e25eaa87754585820e6187cf63d6fbe191a9abb
